@@ -1,4 +1,3 @@
-Welcome to the **fsp **wiki!
+Welcome to the fsp wiki!
 
-# FSP Design Documents
-* mvp link
+* [MVP list](https://github.com/kcheng16/fsp/wiki/MVP)
