@@ -32,3 +32,16 @@
 | `cat_friendly`  | boolean  | not null  |
 | `created_at`  | datetime  | not null  |
 | `updated_at`  | datetime  | not null  |
+
+# `Reviews Table`
+|  Column Name | Data Type  | Details  |
+|---------------|----------|-----------------------|
+| `id`          | integer  | not null, primary key |
+| `reviewer_id` | integer  | not null, indexed     |
+| `listing_id`  | integer  | not null, indexed     |
+| `rating`      | integer  | not null, min 1 max 5 |
+| `body`        | text     | not null              |
+| `created_at`  | datetime | not null              |
+| `updated_at`  | datetime | not null              |
+* index on `reviewer_id`
+* index on `listing_id`
