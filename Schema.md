@@ -24,10 +24,10 @@
 | `host_id`  | integer  | not null, unique, indexed  |
 | `street_address`  | string  | not null, unique  |
 | `city`  | string  | not null  |
-| `country`  | string  | not null  |
 | `postal_code`  | integer  | not null  |
-| `longitude`  | integer  | not null  |
-| `latitude`  | integer  | not null  |
+| `country`  | string  | not null  |
+| `longitude`  | float | not null  |
+| `latitude`  | float | not null  |
 | `price`  | integer  | not null  |
 | `num_of_beds`  | integer  | not null  |
 | `cat_friendly`  | boolean  | not null  |
