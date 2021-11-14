@@ -8,7 +8,7 @@
 
 ### 3. Home Listings (11/22/2021, 2 days)
 * Users can browse through multiple homes
-* User can add a new Listing, edit an existing listing or delete a listing
+* User can add a new Listing, edit an existing listing, or delete a listing
 
 ### 4. Reservations (11/24/2021, 2 days)
 * Logged in users can make reservations
