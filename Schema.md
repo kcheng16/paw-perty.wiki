@@ -1,6 +1,6 @@
 # Database Schema
-# `Users Table`
-|  Column Name | Data Type  | Details  |
+# `users table`
+|  column Name | data type  | details  |
 |---|---|---|
 | `id`  | integer  | 	not null, primary key  |
 | `name`  | string  | not null  |
@@ -11,11 +11,12 @@
 | `created_at`  | datetime  | not null  |
 | `updated_at`  | datetime  | not null  |
 
-* index on email, unique: true
-* index on session_token, unique: true
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
 
-# `Listings Table`
-|  Column Name | Data Type  | Details  |
+# `listings table`
+|  column Name | data Type  | details  |
 |---|---|---|
 |  `id` | integer  | not null, primary key  |
 | `title`  | string  | not null  |
@@ -33,8 +34,10 @@
 | `created_at`  | datetime  | not null  |
 | `updated_at`  | datetime  | not null  |
 
-# `Reviews Table`
-|  Column Name | Data Type  | Details  |
+*`host_id` references `users`
+
+# `reviews table`
+|  column Name | data Type  | details  |
 |---------------|----------|-----------------------|
 | `id`          | integer  | not null, primary key |
 | `reviewer_id` | integer  | not null, indexed     |
@@ -43,5 +46,8 @@
 | `body`        | text     | not null              |
 | `created_at`  | datetime | not null              |
 | `updated_at`  | datetime | not null              |
-* index on `reviewer_id`
-* index on `listing_id`
+
+* `author_id` references `users`
+*`listing_id` references `listings`
+* index on `reviewer_id, unique: true`
+* index on `listing_id, unique: true`
