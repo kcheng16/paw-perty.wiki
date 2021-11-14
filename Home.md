@@ -1,4 +1,11 @@
-Welcome to the fsp wiki!
+# Welcome to the fsp wiki!
+
+### FSP, a AirBnB clone, is a board booking application that allows users to:
+* freely explore listings in various cities
+* create a collection of favorite listings
+* book a stay of different location and date
+
+***
 
 * [MVP list](https://github.com/kcheng16/fsp/wiki/MVP)
 * [Schema](https://github.com/kcheng16/fsp/wiki/Schema)
