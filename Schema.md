@@ -35,6 +35,7 @@
 | `updated_at`  | datetime  | not null  |
 
 * `host_id` references `users`
+* index on `street_address, unique: true`
 
 # `reviews table`
 |  column name | data type  | details  |
