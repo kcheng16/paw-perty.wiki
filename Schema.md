@@ -48,6 +48,8 @@
 | `created_at`    | datetime | not null              |
 | `updated_at`    | datetime | not null              |
 
+* `guest_id` references `users`
+* `listing_id` references `listings`
 * index on `guest_id`
 * index on `listing_id`
 
@@ -62,7 +64,7 @@
 | `created_at`  | datetime | not null              |
 | `updated_at`  | datetime | not null              |
 
-* `author_id` references `users`
-*`listing_id` references `listings`
+* `reviewer_id` references `users`
+* `listing_id` references `listings`
 * index on `reviewer_id, unique: true`
 * index on `listing_id, unique: true`
