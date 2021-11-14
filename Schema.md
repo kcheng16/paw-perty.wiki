@@ -36,6 +36,21 @@
 
 * `host_id` references `users`
 
+# `reservations table`
+|  column name | data type  | details  |
+|-----------------|----------|-----------------------|
+| `id`            | integer  | not null, primary key |
+| `start_date`    | datetime | not null              |
+| `end_date`      | datetime | not null              |
+| `guest_id`      | integer  | not null, indexed     |
+| `listing_id`    | integer  | not null, indexed     |
+| `num_of_guests` | integer  | not null, min 1       |
+| `created_at`    | datetime | not null              |
+| `updated_at`    | datetime | not null              |
+
+* index on `guest_id`
+* index on `listing_id`
+
 # `reviews table`
 |  column name | data type  | details  |
 |---------------|----------|-----------------------|
