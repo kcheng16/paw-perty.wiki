@@ -22,7 +22,7 @@
 | `title`  | string  | not null  |
 | `description`  | text  | not null  |
 | `host_id`  | integer  | not null, unique, indexed  |
-| `street_address`  | string  | not null  |
+| `street_address`  | string  | not null, unique  |
 | `city`  | string  | not null  |
 | `country`  | string  | not null  |
 | `postal_code`  | integer  | not null  |
@@ -35,7 +35,6 @@
 | `updated_at`  | datetime  | not null  |
 
 * `host_id` references `users`
-* index on `street_address, unique: true`
 
 # `reviews table`
 |  column name | data type  | details  |
