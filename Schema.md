@@ -34,7 +34,7 @@
 | `created_at`  | datetime  | not null  |
 | `updated_at`  | datetime  | not null  |
 
-*`host_id` references `users`
+* `host_id` references `users`
 
 # `reviews table`
 |  column Name | data Type  | details  |
