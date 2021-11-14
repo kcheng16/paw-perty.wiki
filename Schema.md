@@ -1,6 +1,6 @@
 # Database Schema
 # `users table`
-|  column Name | data type  | details  |
+|  column name | data type  | details  |
 |---|---|---|
 | `id`  | integer  | 	not null, primary key  |
 | `name`  | string  | not null  |
@@ -16,7 +16,7 @@
 * index on `session_token, unique: true`
 
 # `listings table`
-|  column Name | data Type  | details  |
+|  column name | data type  | details  |
 |---|---|---|
 |  `id` | integer  | not null, primary key  |
 | `title`  | string  | not null  |
@@ -37,7 +37,7 @@
 * `host_id` references `users`
 
 # `reviews table`
-|  column Name | data Type  | details  |
+|  column name | data type  | details  |
 |---------------|----------|-----------------------|
 | `id`          | integer  | not null, primary key |
 | `reviewer_id` | integer  | not null, indexed     |
