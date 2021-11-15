@@ -1,5 +1,5 @@
 # Database Schema
-# `users table`
+# `users`
 |  column name | data type  | details  |
 |---|---|---|
 | `id`  | integer  | 	not null, primary key  |
@@ -15,7 +15,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-# `listings table`
+# `listings`
 |  column name | data type  | details  |
 |---|---|---|
 |  `id` | integer  | not null, primary key  |
@@ -36,7 +36,7 @@
 
 * `host_id` references `users`
 
-# `reservations table`
+# `reservations`
 |  column name | data type  | details  |
 |-----------------|----------|-----------------------|
 | `id`            | integer  | not null, primary key |
@@ -53,7 +53,7 @@
 * index on `guest_id`
 * index on `listing_id`
 
-# `reviews table`
+# `reviews`
 |  column name | data type  | details  |
 |---------------|----------|-----------------------|
 | `id`          | integer  | not null, primary key |
