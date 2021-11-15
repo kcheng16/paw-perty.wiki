@@ -18,12 +18,12 @@
 * `PATCH /api/listings/:id` - edits a listing
 * `DELETE /api/listings/:id` - removes a listing
 
-### `bookings`
-* `GET /api/bookings` - returns relevant bookings
-* `GET /api/bookings/:id` - returns a booking
-* `POST /api/bookings` - creates a booking
-* `PATCH /api/bookings/:id` - edits a booking
-* `DELETE /api/bookings/:id` - removes a booking
+### `reservations`
+* `GET /api/reservations` - returns relevant reservations
+* `GET /api/reservation/:id` - returns a reservation
+* `POST /api/reservation` - creates a reservation
+* `PATCH /api/reservation/:id` - edits a reservation
+* `DELETE /api/reservation/:id` - removes a reservation
 
 ### `reviews`
 * `GET /api/reviews` - returns relevant reviews
