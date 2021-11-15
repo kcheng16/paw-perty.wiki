@@ -11,3 +11,4 @@
 * [Schema](https://github.com/kcheng16/paw-perty/wiki/Schema)
 * [Sample State](https://github.com/kcheng16/paw-perty/wiki/Sample-State)
 * [Backend routes](https://github.com/kcheng16/paw-perty/wiki/Backend-Routes)
+* [Frontend Routes](https://github.com/kcheng16/paw-perty/wiki/Frontend-routes)
