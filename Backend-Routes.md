@@ -12,7 +12,8 @@
 * `DELETE /api/session` - log out
 
 ### `listings`
-* `GET /api/listings` - returns relevant listings (filtered by data/params)
+* `GET /api/listings/:query` - returns relevant listings (filtered by data/params)
+* `GET /api/listings` - returns all listing
 * `GET /api/listings/:id` - returns a listing
 * `POST /api/listings` - creates a listing
 * `PATCH /api/listings/:id` - edits a listing
