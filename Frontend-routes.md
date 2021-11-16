@@ -12,8 +12,6 @@
 * `/users/:userId`
   * `ProfileComponent`
   * `ReservationIndex`
-* `/user/:userId/reservations`
-  * `ReservationIndex`
     * `ReservationIndexItem`
   * `ReservationForm`
 
@@ -21,10 +19,13 @@
 
 * `/listings`
   * `ListingIndex`
+      * `ListingIndexItem`
   * `Map`
 * `/listings/:id`
-  * `ReservationIndex`
+  * `ListingsShow`
   * `ReservationForm`
   * `ReviewForm`
+* `/listings/new`
+  * `ListingForm`
 * `/listings/:id/edit`
-  * `EditListingForm`
+  * `ListingForm`
