@@ -13,7 +13,8 @@
   * `ProfileComponent`
   * `ReservationIndex`
     * `ReservationIndexItem`
-  * `ReservationForm`
+  * `ListingIndex`
+      * `ListingIndexItem`
 
 ***
 
