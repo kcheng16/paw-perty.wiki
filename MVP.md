@@ -4,7 +4,7 @@
 ### 2. New account creation, login, and guest/demo login (11/20/2021, 2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (creating booking a room, and leaving a review)
+* Users can't use certain features without logging in (creating or booking a room, and leaving a review)
 
 ### 3. Home Listings (11/22/2021, 2 days)
 * Users can browse through multiple homes
