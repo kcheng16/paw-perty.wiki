@@ -20,7 +20,6 @@
 
 * `/listings`
   * `ListingIndex`
-      * `ListingIndexItem`
   * `Map`
 * `/listings/:id`
   * `ListingsShow`
