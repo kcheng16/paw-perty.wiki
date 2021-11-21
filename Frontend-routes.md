@@ -19,7 +19,8 @@
 ***
 
 * `/listings`
-  * `ListingIndex`
+  * `ListingsIndex`
+    * `ListingsIndexItem`
   * `Map`
 * `/listings/:id`
   * `ListingsShow`
