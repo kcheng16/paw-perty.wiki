@@ -21,7 +21,7 @@
 |  `id` | integer  | not null, primary key  |
 | `title`  | string  | not null  |
 | `description`  | text  | not null  |
-| `host_id`  | integer  | not null, unique, indexed  |
+| `host_id`  | integer  | not null, indexed  |
 | `street_address`  | string  | not null, unique  |
 | `city`  | string  | not null  |
 | `postal_code`  | integer  | not null  |
