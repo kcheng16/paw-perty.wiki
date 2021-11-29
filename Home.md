@@ -1,9 +1,8 @@
 # Welcome to the Paw-perty wiki!
 
-### Paw-perty, a AirBnB clone, is a board booking application that allows users to:
+### Paw-perty, a AirBnB clone, is a dog-sit booking application that allows users to:
 * freely explore listings in various cities
-* create a collection of favorite listings
-* book a stay of different location and date
+* book a dog-stay of different location and date
 
 ***
 
