@@ -25,7 +25,6 @@
 * `DELETE /api/reservations/:id` - removes a reservation
 
 ### `reviews`
-* `GET /api/reviews` - returns relevant reviews
 * `POST /api/reviews` - creates a review
 * `PATCH /api/reviews/:id` - edits a review
 * `DELETE /api/reviews/:id` - removes a review
