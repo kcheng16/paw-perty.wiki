@@ -29,7 +29,6 @@
         latitude: -122.403546,
         price: 20,
         num_of_beds: 1,
-        cat_friendly: true,
         created_at: Tue, 23 Apr 2020 00:03:21 +0430,
         updated_at: Tue, 25 Apr 2020 00:10:05 +3001
       },
@@ -46,7 +45,6 @@
         latitude: -122.4019536,
         price: 10,
         num_of_beds: 3,
-        cat_friendly: false,
         created_at: Wed, 2 Apr 2020 10:20:02 +1050,
         updated_at: Fri, 15 Mar 2021 08:40:50 +4300
       }
@@ -102,8 +100,7 @@
       listForm: ["Please fill in all fields"]
     }
     session: {
-      currentUserId: 26,
-      currentUserBookings: [22, 38]
+      id: 26,
     }
   }
 }
