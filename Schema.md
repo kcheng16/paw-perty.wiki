@@ -30,7 +30,6 @@
 | `latitude`  | float | not null  |
 | `price`  | integer  | not null  |
 | `num_of_beds`  | integer  | not null  |
-| `cat_friendly`  | boolean  | not null  |
 | `created_at`  | datetime  | not null  |
 | `updated_at`  | datetime  | not null  |
 
