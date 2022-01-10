@@ -92,8 +92,7 @@
       }
     }
     ui: {
-      loading: true/false,
-      modal: true/false
+      modal: "login"
     }
     errors: {
       login: ["Incorrect username/password combination"],
