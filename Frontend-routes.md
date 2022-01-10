@@ -11,8 +11,10 @@
 
 * `/users/:userId`
   * `ProfileComponent`
+* `/users/:userId/reservations`
   * `ReservationIndex`
     * `ReservationIndexItem`
+* `/users/:userId/listings`
   * `ListingIndex`
       * `ListingIndexItem`
 
@@ -21,7 +23,6 @@
 * `/listings`
   * `ListingsIndex`
     * `ListingsIndexItem`
-  * `Map`
 * `/listings/:id`
   * `ListingsShow`
   * `ReservationForm`
@@ -30,3 +31,10 @@
   * `ListingForm`
 * `/listings/:id/edit`
   * `ListingForm`
+
+***
+
+* `/search/:city`
+  * `ListingsIndex`
+    * `ListingsIndexItem`
+  * `Map`
